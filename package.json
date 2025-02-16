@@ -3,7 +3,7 @@
     "displayName": "G-Code Syntax",
     "shortName": "G-Code",
     "description": "Turn VSCode into a fully capable G-Code editor, including language support & more.",
-    "version": "0.7.7",
+    "version": "0.7.8",
     "license": "MIT",
     "publisher": "appliedengdesign",
     "author": {
@@ -82,6 +82,7 @@
                     ".001",
                     ".apt",
                     ".aptcl",
+                    ".anc",
                     ".cls",
                     ".cnc",
                     ".din",
@@ -102,6 +103,7 @@
                     ".lib",
                     ".m",
                     ".min",
+                    ".mmg",
                     ".mpf",
                     ".mpr",
                     ".msb",
@@ -127,6 +129,7 @@
                     ".ssb",
                     ".sub",
                     ".tap",
+                    ".tcn",
                     ".xpi"
                 ],
                 "configuration": "./language/gcode-language.json"

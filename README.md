@@ -84,7 +84,7 @@ This extension adds language syntax for CNC G-Code, code snippets, and colorizat
 | .mpr   | .msb | .nc    | .ncc   | .ncd | .ncf | .ncg | .nci |
 | .ncp   | .ngc | .out   | .pim   | .pit | .plt | .ply | .prg |
 | .pu1   | .rol | .S     | .sbp   | .spf | .ssb | .sub | .tap |
-| .xpi   |      |        |        |      |      |      |      |
+| .tcn   | .xpi | .mmg   | .anc   |      |      |      |      |
 ```
 
 If you would like another file extension supported by this extension, please [open an issue](https://github.com/appliedemgdesign/vscode-gcode-syntax/issues).
@@ -147,7 +147,7 @@ Visit our [projects page](https://github.com/appliedengdesign/vscode-gcode-synta
 
 ## Changelog
 
-Latest Version: v0.7.7
+Latest Version: v0.7.8
 
 Please refer to our [CHANGELOG](https://github.com/appliedengdesign/vscode-gcode-syntax/blob/master/CHANGELOG.md) doc.
 
@@ -162,6 +162,8 @@ For more information on contributing, please refer to the [CONTRIBUTING](https:/
 - Mike Centola ([@mikecentola](https://github.com/mikecentola)) - [contributions](https://github.com/appliedengdesign/vscode-gcode-syntax/commits?author=mikecentola)
 - Zach Allaun ([@zachallaun](https://github.com/zachallaun)) - [contributions](https://github.com/appliedengdesign/vscode-gcode-syntax/commits?author=zachallaun)
 - Patrick Connolly ([@patcon](https://github.com/patcon)) - [contributions](https://github.com/appliedengdesign/vscode-gcode-syntax/commits?author=patcon)
+- Marcin Sobas ([@Msobas2](https://github.com/Msobas2)) - [contributions](https://github.com/appliedengdesign/vscode-gcode-syntax/commits?author=Msobas2)
+
 
 ## About Applied Eng & Design
 
