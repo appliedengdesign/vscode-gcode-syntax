@@ -2,6 +2,12 @@
 
 All changes to G-Code Language Extension will be documented here.
 
+## Unreleased
+
+### Fixes
+
+- Fixed syntax highlighting breaking after a `<` (e.g. slicer template conditionals such as `{if ...<=60}`): the LinuxCNC named-parameter / O-word rule now only starts after `#` or `o`/`O` and ends at the end of the line [#75](https://github.com/appliedengdesign/vscode-gcode-syntax/issues/75)
+
 ## v0.7.7 [#](https://github.com/appliedengdesign/vscode-gcode-syntax/releases/tag/v0.7.7)
 
 ### Fixes
