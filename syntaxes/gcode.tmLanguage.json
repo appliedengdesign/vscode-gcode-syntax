@@ -223,8 +223,8 @@
                     "name": "keyword.control.gcode"
                 },
                 {
-                    "begin": "<",
-                    "end": ">",
+                    "begin": "(?<=[#oO])<",
+                    "end": ">|$",
                     "beginCaptures": {
                         "0": {
                             "name": "markup.bold.gcode"
